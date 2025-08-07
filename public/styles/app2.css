@@ -1,0 +1,167 @@
+html {
+  box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  box-sizing: inherit;
+}
+
+input,
+button {
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+
+  font-family: "poppins";
+  background-color: #080710;
+}
+
+.main {
+  width: 400px;
+  position: relative;
+}
+
+.shape {
+  width: 200px;
+  height: 200px;
+  border-radius: 100%;
+  position: absolute;
+  z-index: -1;
+}
+
+.shape-one {
+  background: linear-gradient(#6a1b9a, #ab47bc);
+  top: -72px;
+  left: -90px;
+}
+
+.shape-two {
+  background: linear-gradient(#424242, #9e9e9e);
+  bottom: -68px;
+  right: -94px;
+}
+
+.form {
+  height: 515px;
+  width: 100%;
+  align-content: center;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.13);
+  border: 2px solid rgba(255, 255, 255, 0.13);
+  border-radius: 10px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+  padding: 35px 35px 35px 35px;
+  backdrop-filter: blure(10px);
+}
+
+.form-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.form-input1 {
+  margin-bottom: 20px;
+}
+
+.form-input3 {
+  margin-bottom: 20px;
+}
+
+.inputs {
+  text-align: start;
+}
+
+.lable {
+  font-size: 16px;
+}
+
+.input {
+  width: 100%;
+  height: 50px;
+  margin-top: 8px;
+  padding: 0 10px;
+  font-size: 14px;
+  font-weight: 300;
+  display: block;
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.07);
+  border-radius: 4px;
+}
+
+input::placeholder {
+  color: #b0bec5;
+}
+
+.form-submit {
+  width: 100%;
+  margin-top: 46px;
+  padding: 15px 0;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  display: block;
+  background-color: #eceff1;
+  color: #080710;
+}
+.form-submit:hover {
+  background-color: #cfd8dc;
+  cursor: grab;
+}
+.toggles-left {
+  font-weight: normal;
+  color: #bfbfc4;
+}
+
+.toggles-right {
+  font-weight: normal;
+  color: #bfbfc4;
+}
+
+.toggles {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+  justify-content: center;
+}
+.toggles input[type="checkbox"] {
+  display: none;
+}
+
+.toggles label {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 30px;
+  box-shadow: inset 2px 2px 4px rgba(101, 78, 191, 0.812);
+  background: linear-gradient(90deg, #ab47bc, #85768d);
+  border-radius: 80px;
+  cursor: pointer;
+}
+
+.handle {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 100%;
+  transition: left 0.4s;
+}
+
+.toggles input[type="checkbox"]:checked + label .handle {
+  left: calc(100% - 25px);
+}
